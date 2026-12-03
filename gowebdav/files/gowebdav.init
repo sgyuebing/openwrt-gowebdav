@@ -1,5 +1,5 @@
 #!/bin/sh /etc/rc.common
-# Copyright (C) 2020 [CTCGFW] Project OpenWRT
+# Copyright (C) 2021 ImmortalWrt
 
 START=99
 STOP=10
@@ -52,5 +52,5 @@ stop() {
 	init_conf
 
 	set_type="stop" && set_firewall 2>"/dev/null"
-	killall "gowebdav" 2>"/dev/null"
+	killall -3 "gowebdav" 2>"/dev/null"
 }
